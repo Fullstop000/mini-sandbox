@@ -1,0 +1,13 @@
+[workspace]
+members = ["sandbox-macro"]
+resolver = "2"
+
+[package]
+name = "mini-sandbox"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sandbox-macro = { path = "sandbox-macro" }
+landlock = "0.4"
+libc = "0.2"
